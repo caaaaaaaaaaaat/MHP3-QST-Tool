@@ -35,7 +35,7 @@
 
 ### 安装
 
-将 `app/build/outputs/apk/debug/app-debug.apk` 传输到安卓手机后安装。
+在[Releases](https://github.com/caaaaaaaaaaaat/MHp3QuestManager/releases)中下载apk文件安装到安卓手机
 
 ### 首次使用
 
