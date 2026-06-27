@@ -1,0 +1,45 @@
+com.xiaoyi.mhp3qst.app-lifecycle-viewmodel-ktx-2.8.5-0 G:\gradle_user_home\caches\8.9\transforms\05a32a527761a305d113617249e85625\transformed\lifecycle-viewmodel-ktx-2.8.5\res
+com.xiaoyi.mhp3qst.app-emoji2-views-helper-1.3.0-1 G:\gradle_user_home\caches\8.9\transforms\09dab12067ae5e687a571bd5f6042b9b\transformed\emoji2-views-helper-1.3.0\res
+com.xiaoyi.mhp3qst.app-constraintlayout-2.1.4-2 G:\gradle_user_home\caches\8.9\transforms\0f250d57f3a86cbc2736b0f726228b4c\transformed\constraintlayout-2.1.4\res
+com.xiaoyi.mhp3qst.app-savedstate-ktx-1.2.1-3 G:\gradle_user_home\caches\8.9\transforms\0f567c00e87c6397f4b16ead8f418e39\transformed\savedstate-ktx-1.2.1\res
+com.xiaoyi.mhp3qst.app-activity-ktx-1.9.2-4 G:\gradle_user_home\caches\8.9\transforms\17049dea2976eac19a9dd844162571e9\transformed\activity-ktx-1.9.2\res
+com.xiaoyi.mhp3qst.app-lifecycle-livedata-2.8.5-5 G:\gradle_user_home\caches\8.9\transforms\19ca4bb0d9f1b26060af100d14b05a08\transformed\lifecycle-livedata-2.8.5\res
+com.xiaoyi.mhp3qst.app-emoji2-1.3.0-6 G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\res
+com.xiaoyi.mhp3qst.app-startup-runtime-1.1.1-7 G:\gradle_user_home\caches\8.9\transforms\310728483b1ffcc4b83ed17145c8c204\transformed\startup-runtime-1.1.1\res
+com.xiaoyi.mhp3qst.app-lifecycle-runtime-release-8 G:\gradle_user_home\caches\8.9\transforms\3ab086ecb2597492c9e317f507a264ec\transformed\lifecycle-runtime-release\res
+com.xiaoyi.mhp3qst.app-lifecycle-viewmodel-release-9 G:\gradle_user_home\caches\8.9\transforms\3c3eda199ccdb09c664a016ace526fa4\transformed\lifecycle-viewmodel-release\res
+com.xiaoyi.mhp3qst.app-fragment-1.8.3-10 G:\gradle_user_home\caches\8.9\transforms\3cbc696a38bef65c4a9b024a0b28d1be\transformed\fragment-1.8.3\res
+com.xiaoyi.mhp3qst.app-profileinstaller-1.3.1-11 G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\res
+com.xiaoyi.mhp3qst.app-preference-1.2.1-12 G:\gradle_user_home\caches\8.9\transforms\41738c4bece1fd9d78c212730d830047\transformed\preference-1.2.1\res
+com.xiaoyi.mhp3qst.app-lifecycle-viewmodel-savedstate-2.8.5-13 G:\gradle_user_home\caches\8.9\transforms\42e5250a23e50d672fbf00804e996db4\transformed\lifecycle-viewmodel-savedstate-2.8.5\res
+com.xiaoyi.mhp3qst.app-fragment-ktx-1.8.3-14 G:\gradle_user_home\caches\8.9\transforms\491e6360c5f84dafd6af7002244120ff\transformed\fragment-ktx-1.8.3\res
+com.xiaoyi.mhp3qst.app-recyclerview-1.3.2-15 G:\gradle_user_home\caches\8.9\transforms\4b86f74b848649b83425a316bd1aeda8\transformed\recyclerview-1.3.2\res
+com.xiaoyi.mhp3qst.app-transition-1.5.0-16 G:\gradle_user_home\caches\8.9\transforms\576b24ef7afc4775dbfb61fa372466fc\transformed\transition-1.5.0\res
+com.xiaoyi.mhp3qst.app-lifecycle-runtime-ktx-release-17 G:\gradle_user_home\caches\8.9\transforms\59459fd23e3d325bedc0e5aba27412ab\transformed\lifecycle-runtime-ktx-release\res
+com.xiaoyi.mhp3qst.app-core-ktx-1.13.1-18 G:\gradle_user_home\caches\8.9\transforms\646291824da8c6b4e3aa7da1dc574f41\transformed\core-ktx-1.13.1\res
+com.xiaoyi.mhp3qst.app-savedstate-1.2.1-19 G:\gradle_user_home\caches\8.9\transforms\6f57d445dc2b7b17599cecc7d5b53684\transformed\savedstate-1.2.1\res
+com.xiaoyi.mhp3qst.app-material-1.12.0-20 G:\gradle_user_home\caches\8.9\transforms\71cd2808239bde278ecaa4add28b95d8\transformed\material-1.12.0\res
+com.xiaoyi.mhp3qst.app-slidingpanelayout-1.2.0-21 G:\gradle_user_home\caches\8.9\transforms\77c482386ae7e7a746a8160d06d90687\transformed\slidingpanelayout-1.2.0\res
+com.xiaoyi.mhp3qst.app-core-runtime-2.2.0-22 G:\gradle_user_home\caches\8.9\transforms\7de4202b32b7b584b96361a782a8aa12\transformed\core-runtime-2.2.0\res
+com.xiaoyi.mhp3qst.app-lifecycle-process-2.8.5-23 G:\gradle_user_home\caches\8.9\transforms\833a01faa99694897390d4bb46ce95c1\transformed\lifecycle-process-2.8.5\res
+com.xiaoyi.mhp3qst.app-activity-1.9.2-24 G:\gradle_user_home\caches\8.9\transforms\9cf027d8a88998b78b74a4d85622f1b7\transformed\activity-1.9.2\res
+com.xiaoyi.mhp3qst.app-window-1.0.0-25 G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\res
+com.xiaoyi.mhp3qst.app-cardview-1.0.0-26 G:\gradle_user_home\caches\8.9\transforms\a92079a35573fb6362848d88369ef5c8\transformed\cardview-1.0.0\res
+com.xiaoyi.mhp3qst.app-annotation-experimental-1.4.0-27 G:\gradle_user_home\caches\8.9\transforms\b48bae19ebacd195e0ced0ba8427e9d3\transformed\annotation-experimental-1.4.0\res
+com.xiaoyi.mhp3qst.app-appcompat-1.7.0-28 G:\gradle_user_home\caches\8.9\transforms\b6c5e032a003934e4adfaba9fa53f2ca\transformed\appcompat-1.7.0\res
+com.xiaoyi.mhp3qst.app-preference-ktx-1.2.1-29 G:\gradle_user_home\caches\8.9\transforms\bae201ce6e0ecafa5bfea51b137d7cf3\transformed\preference-ktx-1.2.1\res
+com.xiaoyi.mhp3qst.app-coordinatorlayout-1.1.0-30 G:\gradle_user_home\caches\8.9\transforms\c7702d770de6a0e30c50ea4ac915031d\transformed\coordinatorlayout-1.1.0\res
+com.xiaoyi.mhp3qst.app-core-1.13.1-31 G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\res
+com.xiaoyi.mhp3qst.app-customview-poolingcontainer-1.0.0-32 G:\gradle_user_home\caches\8.9\transforms\c86c174e756db69cdf0b5a228647b9fa\transformed\customview-poolingcontainer-1.0.0\res
+com.xiaoyi.mhp3qst.app-lifecycle-livedata-core-2.8.5-33 G:\gradle_user_home\caches\8.9\transforms\cb1f2d0c97f791a54c37a9d3f6dd9851\transformed\lifecycle-livedata-core-2.8.5\res
+com.xiaoyi.mhp3qst.app-viewpager2-1.1.0-beta02-34 G:\gradle_user_home\caches\8.9\transforms\d3a49b58f0bbdd11c270366a1243fecd\transformed\viewpager2-1.1.0-beta02\res
+com.xiaoyi.mhp3qst.app-drawerlayout-1.1.1-35 G:\gradle_user_home\caches\8.9\transforms\e0a0db477da5c0c3a680adb437df85f3\transformed\drawerlayout-1.1.1\res
+com.xiaoyi.mhp3qst.app-appcompat-resources-1.7.0-36 G:\gradle_user_home\caches\8.9\transforms\e9a7a4a42f17411a1dd7d1be9c014d85\transformed\appcompat-resources-1.7.0\res
+com.xiaoyi.mhp3qst.app-lifecycle-livedata-core-ktx-2.8.5-37 G:\gradle_user_home\caches\8.9\transforms\ead51c350c8c259ac61f0c69b1e1daf5\transformed\lifecycle-livedata-core-ktx-2.8.5\res
+com.xiaoyi.mhp3qst.app-pngs-38 G:\projects\QST tool Android\app\build\generated\res\pngs\debug
+com.xiaoyi.mhp3qst.app-resValues-39 G:\projects\QST tool Android\app\build\generated\res\resValues\debug
+com.xiaoyi.mhp3qst.app-packageDebugResources-40 G:\projects\QST tool Android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.xiaoyi.mhp3qst.app-packageDebugResources-41 G:\projects\QST tool Android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.xiaoyi.mhp3qst.app-debug-42 G:\projects\QST tool Android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.xiaoyi.mhp3qst.app-debug-43 G:\projects\QST tool Android\app\src\debug\res
+com.xiaoyi.mhp3qst.app-main-44 G:\projects\QST tool Android\app\src\main\res

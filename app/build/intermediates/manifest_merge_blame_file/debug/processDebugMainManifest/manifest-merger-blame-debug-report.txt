@@ -1,0 +1,225 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.xiaoyi.mhp3qst"
+4    android:versionCode="3"
+5    android:versionName="0.3" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Legacy storage permissions (Android 10 and below / legacy apps) -->
+12    <uses-permission
+12-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:6:5-7:38
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:6:22-77
+14        android:maxSdkVersion="32" />
+14-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:7:9-35
+15    <uses-permission
+15-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:8:5-9:38
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:8:22-78
+17        android:maxSdkVersion="29" />
+17-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:9:9-35
+18    <!-- All files access for Android 11+ (R+) to reach PPSSPP workspace -->
+19    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+19-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:11:5-12:40
+19-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:11:22-79
+20
+21    <permission
+21-->[androidx.core:core:1.13.1] G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+22        android:name="com.xiaoyi.mhp3qst.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.13.1] G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.13.1] G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.xiaoyi.mhp3qst.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.13.1] G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.13.1] G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:14:5-71:19
+28        android:name="com.xiaoyi.mhp3qst.Mhp3App"
+28-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:15:9-32
+29        android:allowBackup="true"
+29-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:16:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.13.1] G:\gradle_user_home\caches\8.9\transforms\c7d9af68416eeecf8a4a6ac0b77be855\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+31        android:dataExtractionRules="@xml/data_extraction_rules"
+31-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:17:9-65
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:fullBackupContent="@xml/backup_rules"
+34-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:18:9-54
+35        android:icon="@mipmap/ic_launcher"
+35-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:19:9-43
+36        android:label="@string/app_name"
+36-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:20:9-41
+37        android:localeConfig="@xml/locale_config"
+37-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:21:9-50
+38        android:requestLegacyExternalStorage="true"
+38-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:25:9-52
+39        android:roundIcon="@mipmap/ic_launcher_round"
+39-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:22:9-54
+40        android:supportsRtl="true"
+40-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:23:9-35
+41        android:theme="@style/Theme.MHp3QuestManager" >
+41-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:24:9-54
+42        <activity
+42-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:28:9-37:20
+43            android:name="com.xiaoyi.mhp3qst.ui.main.MainActivity"
+43-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:29:13-49
+44            android:configChanges="orientation|screenSize|keyboardHidden"
+44-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:31:13-74
+45            android:exported="true"
+45-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:30:13-36
+46            android:theme="@style/Theme.MHp3QuestManager" >
+46-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:32:13-58
+47            <intent-filter>
+47-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:33:13-36:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:34:17-69
+48-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:34:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:35:17-77
+50-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:35:27-74
+51            </intent-filter>
+52        </activity>
+53        <activity
+53-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:39:9-43:66
+54            android:name="com.xiaoyi.mhp3qst.ui.settings.SettingsActivity"
+54-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:40:13-57
+55            android:exported="false"
+55-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:41:13-37
+56            android:label="@string/settings_title"
+56-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:42:13-51
+57            android:parentActivityName="com.xiaoyi.mhp3qst.ui.main.MainActivity" />
+57-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:43:13-63
+58        <activity
+58-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:45:9-49:74
+59            android:name="com.xiaoyi.mhp3qst.ui.about.AboutActivity"
+59-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:46:13-51
+60            android:exported="false"
+60-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:47:13-37
+61            android:label="@string/about_title"
+61-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:48:13-48
+62            android:parentActivityName="com.xiaoyi.mhp3qst.ui.settings.SettingsActivity" />
+62-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:49:13-71
+63
+64        <!-- File provider for sharing exported quest zips -->
+65        <provider
+66            android:name="androidx.core.content.FileProvider"
+66-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:53:13-62
+67            android:authorities="com.xiaoyi.mhp3qst.fileprovider"
+67-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:54:13-64
+68            android:exported="false"
+68-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:55:13-37
+69            android:grantUriPermissions="true" >
+69-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:56:13-47
+70            <meta-data
+70-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:57:13-59:63
+71                android:name="android.support.FILE_PROVIDER_PATHS"
+71-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:58:17-67
+72                android:resource="@xml/file_provider_paths" />
+72-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:59:17-60
+73        </provider>
+74
+75        <!-- Per-app language persistence on API < 33 (autoStoreLocales) -->
+76        <service
+76-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:63:9-70:19
+77            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+77-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:64:13-82
+78            android:enabled="false"
+78-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:65:13-36
+79            android:exported="false" >
+79-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:66:13-37
+80            <meta-data
+80-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:67:13-69:40
+81                android:name="autoStoreLocales"
+81-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:68:17-48
+82                android:value="true" />
+82-->G:\projects\QST tool Android\app\src\main\AndroidManifest.xml:69:17-37
+83        </service>
+84
+85        <provider
+85-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+86            android:name="androidx.startup.InitializationProvider"
+86-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+87            android:authorities="com.xiaoyi.mhp3qst.androidx-startup"
+87-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+88            android:exported="false" >
+88-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+89            <meta-data
+89-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+90-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+91                android:value="androidx.startup" />
+91-->[androidx.emoji2:emoji2:1.3.0] G:\gradle_user_home\caches\8.9\transforms\268b965e38ac6c3d7965eb62437bdecd\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.lifecycle:lifecycle-process:2.8.5] G:\gradle_user_home\caches\8.9\transforms\833a01faa99694897390d4bb46ce95c1\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+93-->[androidx.lifecycle:lifecycle-process:2.8.5] G:\gradle_user_home\caches\8.9\transforms\833a01faa99694897390d4bb46ce95c1\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:30:17-78
+94                android:value="androidx.startup" />
+94-->[androidx.lifecycle:lifecycle-process:2.8.5] G:\gradle_user_home\caches\8.9\transforms\833a01faa99694897390d4bb46ce95c1\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+97                android:value="androidx.startup" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+98        </provider>
+99
+100        <uses-library
+100-->[androidx.window:window:1.0.0] G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+101            android:name="androidx.window.extensions"
+101-->[androidx.window:window:1.0.0] G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+102            android:required="false" />
+102-->[androidx.window:window:1.0.0] G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+103        <uses-library
+103-->[androidx.window:window:1.0.0] G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+104            android:name="androidx.window.sidecar"
+104-->[androidx.window:window:1.0.0] G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+105            android:required="false" />
+105-->[androidx.window:window:1.0.0] G:\gradle_user_home\caches\8.9\transforms\a0a84b89f2a6d685d05354aeba69520f\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+106
+107        <receiver
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+108            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+109            android:directBootAware="false"
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+110            android:enabled="true"
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+111            android:exported="true"
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+112            android:permission="android.permission.DUMP" >
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+114                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+117                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+120                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+123                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] G:\gradle_user_home\caches\8.9\transforms\3cc3ab78dc9af0d267f82d11f11d6bec\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+124            </intent-filter>
+125        </receiver>
+126    </application>
+127
+128</manifest>

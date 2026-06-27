@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="language_entries">
+        <item>@string/language_system_default</item>
+        <item>@string/language_chinese_simplified</item>
+        <item>@string/language_english</item>
+        <item>@string/language_japanese</item>
+    </string-array>
+    <string-array name="language_values">
+        <item>system</item>
+        <item>zh-CN</item>
+        <item>en</item>
+        <item>ja</item>
+    </string-array>
+    <string name="about_author_label">作者</string>
+    <string name="about_github_label">GitHub</string>
+    <string name="about_qq_label">QQ</string>
+    <string name="about_title">关于</string>
+    <string name="about_version_label">版本</string>
+    <string name="action_activate">切换</string>
+    <string name="action_delete">删除</string>
+    <string name="action_export">导出</string>
+    <string name="action_settings">设置</string>
+    <string name="activate_failed">切换失败</string>
+    <string name="activate_success">已切换配信任务</string>
+    <string name="active_quest">当前启用</string>
+    <string name="app_name">MHp3配信任务管理器</string>
+    <string name="author_github">https://github.com/caaaaaaaaaaaat</string>
+    <string name="author_name">小忆</string>
+    <string name="author_qq">1726956536</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="confirm_delete">确定删除该配信任务吗？</string>
+    <string name="confirm_delete_active">该配信任务正在使用，删除将同时清除工作区配信文件。确定删除吗？</string>
+    <string name="copy_to_clipboard">已复制到剪贴板</string>
+    <string name="delete_success">已删除</string>
+    <string name="empty_quest_list">暂无配信任务，点击右上角加号导入</string>
+    <string name="enter_quest_name">请输入配信任务名称</string>
+    <string name="error_generic">操作失败</string>
+    <string name="export_failed">导出失败</string>
+    <string name="export_success">导出成功</string>
+    <string name="exporting">正在导出…</string>
+    <string name="fab_import">导入配信任务</string>
+    <string name="github_open_failed">无法打开链接</string>
+    <string name="go_to_settings">前往设置</string>
+    <string name="grant_all_files_access">需要“所有文件访问权限”</string>
+    <string name="import_from_folder">从文件夹导入</string>
+    <string name="import_from_zip">从压缩包导入</string>
+    <string name="import_success">导入成功</string>
+    <string name="importing">正在导入…</string>
+    <string name="invalid_quest_file">非法的配信文件</string>
+    <string name="language_chinese_simplified">简体中文</string>
+    <string name="language_english">English</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_system_default">跟随系统语言</string>
+    <string name="name_already_exists">该名称已存在，请换一个</string>
+    <string name="no_quest_to_export">请先选择一个配信任务</string>
+    <string name="permission_required">需要存储权限才能操作</string>
+    <string name="pref_about_title">关于</string>
+    <string name="pref_language_summary">选择应用语言</string>
+    <string name="pref_language_title">多语言设置</string>
+    <string name="pref_workspace_summary">更改PPSSPP的PSP数据目录位置</string>
+    <string name="pref_workspace_title">PSP目录设置</string>
+    <string name="quest_name_hint">配信任务名称</string>
+    <string name="select_folder_to_import">选择配信任务文件夹</string>
+    <string name="settings_title">设置</string>
+    <string name="workspace_auto_detected">已自动检测到PSP目录</string>
+    <string name="workspace_current_path">当前路径</string>
+    <string name="workspace_prompt_message">请选择PPSSPP的PSP数据目录（通常为 PSP 或 PPSSPP/PSP 文件夹），应用将自动找到其中的SAVEDATA工作区</string>
+    <string name="workspace_prompt_select">选择目录</string>
+    <string name="workspace_prompt_title">选择PSP目录</string>
+    <string name="workspace_quest_exists">检测到工作区已存在配信任务</string>
+    <string name="workspace_set_failed">无法解析所选目录路径</string>
+    <string name="workspace_set_success">工作区目录设置成功</string>
+</resources>

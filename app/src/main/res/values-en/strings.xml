@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MHp3 Quest Manager</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About</string>
+
+    <!-- Main page -->
+    <string name="empty_quest_list">No quests yet. Tap + to import</string>
+    <string name="fab_import">Import quest</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Import -->
+    <string name="import_from_zip">Import from ZIP</string>
+    <string name="import_from_folder">Import from folder</string>
+    <string name="enter_quest_name">Enter quest name</string>
+    <string name="quest_name_hint">Quest name</string>
+    <string name="confirm">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="importing">Importing…</string>
+    <string name="import_success">Imported successfully</string>
+    <string name="invalid_quest_file">Invalid quest file</string>
+    <string name="name_already_exists">This name already exists, please choose another</string>
+
+    <!-- Quest item actions -->
+    <string name="action_activate">Switch</string>
+    <string name="action_export">Export</string>
+    <string name="action_delete">Delete</string>
+    <string name="active_quest">Active</string>
+    <string name="confirm_delete">Delete this quest?</string>
+    <string name="confirm_delete_active">This quest is active. Deleting will also remove the workspace quest files. Continue?</string>
+    <string name="delete_success">Deleted</string>
+    <string name="activate_success">Quest switched</string>
+    <string name="activate_failed">Switch failed</string>
+    <string name="workspace_quest_exists">A quest already exists in the workspace</string>
+
+    <!-- Export -->
+    <string name="exporting">Exporting…</string>
+    <string name="export_success">Exported successfully</string>
+    <string name="export_failed">Export failed</string>
+    <string name="no_quest_to_export">Please select a quest first</string>
+
+    <!-- Settings -->
+    <string name="pref_language_title">Language</string>
+    <string name="pref_language_summary">Choose app language</string>
+    <string name="pref_about_title">About</string>
+    <string name="language_chinese_simplified">简体中文</string>
+    <string name="language_english">English</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_system_default">Follow system</string>
+
+    <!-- About page -->
+    <string name="about_version_label">Version</string>
+    <string name="about_author_label">Author</string>
+    <string name="about_qq_label">QQ</string>
+    <string name="about_github_label">GitHub</string>
+    <string name="author_name">Xiaoyi</string>
+    <string name="author_qq">1726956536</string>
+    <string name="author_github">https://github.com/caaaaaaaaaaaat</string>
+    <string name="github_open_failed">Cannot open link</string>
+    <string name="copy_to_clipboard">Copied to clipboard</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Operation failed</string>
+    <string name="permission_required">Storage permission required</string>
+    <string name="grant_all_files_access">All files access permission required</string>
+    <string name="go_to_settings">Go to settings</string>
+    <string name="select_folder_to_import">Select the quest folder</string>
+
+    <!-- Workspace directory -->
+    <string name="workspace_auto_detected">PSP directory auto-detected</string>
+    <string name="workspace_prompt_title">Select PSP Directory</string>
+    <string name="workspace_prompt_message">Select the PPSSPP PSP data directory (usually PSP or PPSSPP/PSP). The app will find the SAVEDATA workspace automatically.</string>
+    <string name="workspace_prompt_select">Select folder</string>
+    <string name="workspace_set_success">Workspace directory set successfully</string>
+    <string name="workspace_set_failed">Cannot resolve the selected directory path</string>
+    <string name="pref_workspace_title">PSP Directory</string>
+    <string name="pref_workspace_summary">Change the PPSSPP PSP data directory</string>
+    <string name="workspace_current_path">Current path</string>
+</resources>

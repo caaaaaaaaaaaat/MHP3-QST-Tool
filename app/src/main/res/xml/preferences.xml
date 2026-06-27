@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/settings_title">
+
+        <Preference
+            android:key="workspace_path"
+            android:title="@string/pref_workspace_title"
+            android:summary="@string/pref_workspace_summary"
+            app:iconSpaceReserved="false" />
+
+        <ListPreference
+            android:key="app_language"
+            android:title="@string/pref_language_title"
+            android:summary="@string/pref_language_summary"
+            android:entries="@array/language_entries"
+            android:entryValues="@array/language_values"
+            android:defaultValue="system"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/about_title">
+
+        <Preference
+            android:key="open_about"
+            android:title="@string/pref_about_title"
+            app:iconSpaceReserved="false">
+            <intent
+                android:targetPackage="com.xiaoyi.mhp3qst"
+                android:targetClass="com.xiaoyi.mhp3qst.ui.about.AboutActivity" />
+        </Preference>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
