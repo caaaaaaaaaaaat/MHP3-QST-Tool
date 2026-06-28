@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.xiaoyi.mhp3qst.util.QuestValidatorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-06-27T15:31:27" hostname="XIAOYI" time="0.063">
+<testsuite name="com.xiaoyi.mhp3qst.util.QuestValidatorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-06-28T03:31:16" hostname="XIAOYI" time="0.066">
   <properties/>
-  <testcase name="valid folder with all 5 required files returns Valid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.028"/>
+  <testcase name="valid folder with all 5 required files returns Valid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.032"/>
   <testcase name="non-existent folder returns Invalid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.001"/>
-  <testcase name="folder missing one required file returns Invalid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.014"/>
-  <testcase name="zip missing required files returns Invalid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.012"/>
-  <testcase name="valid zip with ULJM05800QST folder and 5 files returns Valid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.004"/>
+  <testcase name="folder missing one required file returns Invalid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.013"/>
+  <testcase name="zip missing required files returns Invalid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.01"/>
+  <testcase name="valid zip with ULJM05800QST folder and 5 files returns Valid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.006"/>
   <testcase name="zip without ULJM05800QST folder returns Invalid" classname="com.xiaoyi.mhp3qst.util.QuestValidatorTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

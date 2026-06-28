@@ -1,154 +1,158 @@
 [
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-mdpi_ic_launcher_foreground.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-mdpi/ic_launcher_foreground.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_import.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_import.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxhdpi_ic_launcher_round.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxhdpi/ic_launcher_round.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_circle.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_circle.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxxhdpi_ic_launcher_web.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxxhdpi/ic_launcher_web.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_check.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_check.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxhdpi/ic_launcher_foreground.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-hdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-hdpi_ic_launcher_foreground.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-hdpi/ic_launcher_foreground.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-hdpi\\ic_launcher_foreground.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/layout_item_quest.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/layout/item_quest.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_circle.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_circle.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_info.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_info.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/xml_backup_rules.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/xml/backup_rules.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\xml_data_extraction_rules.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\xml\\data_extraction_rules.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xhdpi/ic_launcher_foreground.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-hdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_export.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_export.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\xml_file_provider_paths.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\xml\\file_provider_paths.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxxhdpi_ic_launcher.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxxhdpi/ic_launcher.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxhdpi\\ic_launcher_foreground.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_settings.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_settings.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xhdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxhdpi_ic_launcher.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxhdpi/ic_launcher.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_settings.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_settings.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_add.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_add.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxxhdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-mdpi_ic_launcher_round.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-mdpi/ic_launcher_round.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\xml_locale_config.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\xml\\locale_config.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\menu_menu_main.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\menu\\menu_main.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-anydpi-v26/ic_launcher_round.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_share.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_share.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_import.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_import.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\xml_preferences.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\xml\\preferences.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_info.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_info.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xhdpi\\ic_launcher_foreground.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-hdpi_ic_launcher.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-hdpi/ic_launcher.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_activate.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_activate.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-mdpi_ic_launcher.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-mdpi/ic_launcher.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\layout_activity_settings.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\layout\\activity_settings.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/xml_preferences.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/xml/preferences.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\xml_backup_rules.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\xml\\backup_rules.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_activate.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_activate.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-mdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-anydpi-v26/ic_launcher.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-mdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xhdpi_ic_launcher.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xhdpi/ic_launcher.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-mdpi\\ic_launcher_foreground.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-hdpi_ic_launcher_round.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-hdpi/ic_launcher_round.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xxxhdpi/ic_launcher_round.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\layout_item_quest.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\layout\\item_quest.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/mipmap-xhdpi_ic_launcher_round.png.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/mipmap-xhdpi/ic_launcher_round.png"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/xml_data_extraction_rules.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/xml/data_extraction_rules.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\layout_activity_main.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\layout\\activity_main.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/xml_locale_config.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/xml/locale_config.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xhdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_delete.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_delete.xml"
-    },
-    {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/layout_activity_about.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/layout/activity_about.xml"
-    },
-    {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/layout_activity_settings.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/layout/activity_settings.xml"
-    },
-    {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_check.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_check.xml"
-    },
-    {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/drawable_ic_share.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/drawable/ic_share.xml"
-    },
-    {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/menu_menu_main.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/menu/menu_main.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_round.png"
     },
     {
         "merged": "com.xiaoyi.mhp3qst.app-debug-42:/layout_activity_main.xml.flat",
         "source": "com.xiaoyi.mhp3qst.app-main-44:/layout/activity_main.xml"
     },
     {
-        "merged": "com.xiaoyi.mhp3qst.app-debug-42:/xml_file_provider_paths.xml.flat",
-        "source": "com.xiaoyi.mhp3qst.app-main-44:/xml/file_provider_paths.xml"
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxxhdpi_ic_launcher_web.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxxhdpi\\ic_launcher_web.png"
+    },
+    {
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_delete.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_export.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_export.xml"
+    },
+    {
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\drawable_ic_add.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\layout_activity_about.xml.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-debug-42:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "G:\\gradle_user_home\\daemon\\8.9\\com.xiaoyi.mhp3qst.app-main-44:\\mipmap-xxhdpi\\ic_launcher_round.png"
     }
 ]
